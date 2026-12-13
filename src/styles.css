@@ -1,0 +1,133 @@
+@import "tailwindcss" source(none);
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/space-grotesk";
+@source "../src";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
+  --color-gold: var(--gold);
+
+  --shadow-glow: 0 18px 42px -18px color-mix(in oklab, var(--primary) 38%, transparent);
+  --shadow-card: 0 8px 30px -14px rgba(13, 34, 41, 0.08);
+}
+
+/* "Light Editorial Teal & Slate Studio" — MetaPlayer */
+:root {
+  color-scheme: light;
+  --radius: 0.875rem;
+
+  --background: #F4F8F9;
+  --foreground: #0D2229;
+
+  --card: #FFFFFF;
+  --card-foreground: #0D2229;
+
+  --popover: #FFFFFF;
+  --popover-foreground: #0D2229;
+
+  /* Primary: Teal-600 */
+  --primary: #0D9488;
+  --primary-foreground: #FFFFFF;
+
+  --secondary: #E6F0F2;
+  --secondary-foreground: #0D2229;
+
+  --muted: #EBF2F4;
+  --muted-foreground: #46616B;
+
+  /* Accent: Tangerine Coral */
+  --accent: #F97316;
+  --accent-foreground: #FFFFFF;
+
+  --destructive: #DC2626;
+  --destructive-foreground: #FFFFFF;
+
+  --border: #DCE6EA;
+  --input: #DCE6EA;
+  --ring: #0D9488;
+
+  --whatsapp: #16A34A;
+  --whatsapp-foreground: #FFFFFF;
+  --gold: #F59E0B;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--primary) 22%, transparent);
+    color: var(--foreground);
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  max-width: 80rem;
+}
+
+@utility studio-card {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE6EA;
+  box-shadow: 0 8px 30px -16px rgba(13, 34, 41, 0.08);
+}
+
+@utility glass-telemetry {
+  background: rgba(13, 34, 41, 0.72);
+  backdrop-filter: blur(18px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.55);
+}
+
+@utility gradient-text {
+  background: linear-gradient(135deg, #0D9488 0%, #0F766E 55%, #F97316 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

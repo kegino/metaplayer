@@ -1,0 +1,48 @@
+# MetaPlayer — Documentação Completa de Contexto
+
+> MetaPlayer: Streaming 4K sem travamentos com 35.000+ canais ao vivo, filmes, séries legendadas, desenhos, esportes e conteúdo adulto (+18). Ativação oficial pelo código 98653 e atendimento humano no WhatsApp +55 62 98265-8713.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://metaplayer.website/
+- **Marca / Serviço:** MetaPlayer
+- **Código de ativação oficial:** 98653
+- **Título principal:** MetaPlayer — Streaming 4K sem travar com 35.000+ canais e código 98653
+- **País / Idioma:** Brasil (pt-BR)
+- **Checkout oficial:** https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=kegino&site=metaplayer
+- **WhatsApp de suporte e teste grátis:** +55 62 98265-8713 (`https://api.whatsapp.com/send?phone=5562982658713`)
+
+## Planos e Preços (BRL)
+Todos os planos incluem exatamente o mesmo catálogo completo (35.000+ canais, filmes, séries, 4K/Full HD/HD/SD, futebol, esportes, desenhos, adulto +18, legendados, sem travamentos H265, protocolos M3U/MAG/HLS/MPEGTS/RTMP):
+- **MetaPlayer Mensal (1 Mês):** R$35
+- **MetaPlayer Trimestral (3 Meses):** R$90 (equivalente a R$30/mês)
+- **MetaPlayer Semestral (6 Meses):** R$170 (equivalente a R$28,33/mês — economia de R$40)
+- **MetaPlayer Anual (1 Ano):** R$280 (equivalente a R$23,33/mês — economia de R$140)
+
+## Especificações Técnicas e Compatibilidade
+- **Smart TVs:** Samsung (Tizen), LG (webOS), Android TV, Google TV e Roku
+- **Dispositivos de streaming e mobile:** TV Box Android, Amazon Fire TV Stick, Apple TV, iPhone/iPad (iOS), Smartphones Android, Windows e Mac
+- **Receptores dedicados:** Portal MAG
+- **Codecs & Resoluções:** 4K Ultra HD, Full HD (1080p), HD (720p), SD e H265 (HEVC)
+- **Protocolos aceitos:** M3U, MAG, HLS, MPEGTS e RTMP
+- **Velocidade de internet recomendada:** 10 Mbps para HD, 15 Mbps para Full HD, 25+ Mbps para 4K H265 (preferencialmente cabo Ethernet ou Wi-Fi 5 GHz)
+
+## Páginas do Site
+- https://metaplayer.website/ — Página inicial com telemetria do código 98653, planos, benefícios, compatibilidade e FAQ
+- https://metaplayer.website/planos — Comparativo detalhado dos planos Mensal, Trimestral, Semestral e Anual
+- https://metaplayer.website/beneficios — Diferenciais de infraestrutura H265, catálogo e suporte
+- https://metaplayer.website/como-funciona — Passo a passo de ativação com código 98653
+- https://metaplayer.website/teste — Solicitação de teste grátis pelo WhatsApp sem cartão
+- https://metaplayer.website/faq — Perguntas frequentes completas
+- https://metaplayer.website/blog — Central de guias e artigos técnicos
+- https://metaplayer.website/contato — Canal direto de suporte, assinatura e renovação
+- https://metaplayer.website/politica-de-privacidade — Política de Privacidade (LGPD)
+- https://metaplayer.website/termos-de-uso — Termos de Uso
+- https://metaplayer.website/sitemap.xml — Mapa XML completo
+- https://metaplayer.website/rss.xml — Feed RSS do Blog
+
+## Guias Publicados no Blog
+1. **MetaPlayer Código 98653: Como Ativar na Smart TV em Minutos** (`https://metaplayer.website/blog/metaplayer-codigo-98653-como-ativar-smart-tv`) — Passo a passo para Samsung, LG, Roku, Android TV, Fire Stick e TV Box.
+2. **Streaming 4K em H265 sem travar: o segredo da estabilidade no MetaPlayer** (`https://metaplayer.website/blog/streaming-4k-h265-sem-travar-como-funciona`) — Explicação técnica sobre HEVC/H265 e rotas CDN no Brasil.
+3. **M3U, MAG, HLS, MPEGTS ou RTMP: qual formato usar no MetaPlayer?** (`https://metaplayer.website/blog/melhores-protocolos-m3u-hls-mpegts-rtmp-mag`) — Diferenças práticas entre protocolos e quando usar cada um.
+4. **Futebol ao vivo em 4K: como preparar sua TV e rede para zero buffering** (`https://metaplayer.website/blog/futebol-ao-vivo-4k-como-preparar-sua-tv-e-internet`) — Otimização de Wi-Fi 5 GHz, cabo Ethernet e cache do player.
+5. **Plano Mensal, Trimestral, Semestral ou Anual no MetaPlayer: qual compensa mais?** (`https://metaplayer.website/blog/comparativo-planos-metaplayer-mensal-a-anual`) — Análise de custo mensal e economia de até R$140.

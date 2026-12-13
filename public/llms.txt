@@ -1,0 +1,49 @@
+# MetaPlayer
+
+> MetaPlayer: Streaming 4K sem travamentos com 35.000+ canais ao vivo, filmes, séries legendadas e futebol ao vivo. Código oficial de ativação 98653 e teste grátis pelo WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://metaplayer.website/
+- **Marca / Serviço:** MetaPlayer
+- **Código de ativação oficial:** 98653
+- **Título principal:** MetaPlayer — Streaming 4K sem travar com 35.000+ canais e código 98653
+- **País / Idioma:** Brasil (pt-BR)
+- **Catálogo:** 35.000+ canais ao vivo, filmes, séries, desenhos infantis, esportes, futebol e categoria adulto (+18)
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Protocolos suportados:** M3U, MAG, HLS, MPEGTS e RTMP
+- **Internet recomendada:** 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Atendimento:** WhatsApp +55 62 98265-8713
+
+## Planos e Preços (BRL)
+- **MetaPlayer Mensal (1 Mês):** R$35
+- **MetaPlayer Trimestral (3 Meses):** R$90
+- **MetaPlayer Semestral (6 Meses):** R$170
+- **MetaPlayer Anual (1 Ano):** R$280
+
+## Páginas Principais
+- [Página Inicial](https://metaplayer.website/)
+- [Planos MetaPlayer](https://metaplayer.website/planos)
+- [Benefícios](https://metaplayer.website/beneficios)
+- [Como Funciona](https://metaplayer.website/como-funciona)
+- [Teste Grátis](https://metaplayer.website/teste)
+- [Perguntas Frequentes (FAQ)](https://metaplayer.website/faq)
+- [Blog MetaPlayer](https://metaplayer.website/blog)
+- [Contato](https://metaplayer.website/contato)
+- [Política de Privacidade](https://metaplayer.website/politica-de-privacidade)
+- [Termos de Uso](https://metaplayer.website/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **O que é o MetaPlayer e para que serve o código 98653?** O MetaPlayer é uma plataforma completa de streaming com mais de 35.000 canais ao vivo, filmes, séries e esportes em 4K, Full HD, HD e SD. O código oficial 98653 identifica o servidor dedicado da rede para ativação rápida.
+- **O MetaPlayer trava durante jogos de futebol?** Não. A transmissão usa compressão H265 (HEVC) e rotas CDN brasileiras para manter fluidez em horários de pico.
+- **Em quais aparelhos funciona?** Smart TVs (Samsung, LG, Roku, Android TV, Google TV), TV Box, Fire Stick, Android, iPhone, Windows, Mac e receptores MAG via M3U, MAG, HLS, MPEGTS e RTMP.
+- **Posso testar antes de assinar?** Sim. O teste grátis é liberado em minutos pelo WhatsApp +55 62 98265-8713 sem cartão.
+
+## Guias e Artigos do Blog
+- [MetaPlayer Código 98653: Como Ativar na Smart TV em Minutos](https://metaplayer.website/blog/metaplayer-codigo-98653-como-ativar-smart-tv)
+- [Streaming 4K em H265 sem travar: o segredo da estabilidade no MetaPlayer](https://metaplayer.website/blog/streaming-4k-h265-sem-travar-como-funciona)
+- [M3U, MAG, HLS, MPEGTS ou RTMP: qual formato usar no MetaPlayer?](https://metaplayer.website/blog/melhores-protocolos-m3u-hls-mpegts-rtmp-mag)
+- [Futebol ao vivo em 4K: como preparar sua TV e rede para zero buffering](https://metaplayer.website/blog/futebol-ao-vivo-4k-como-preparar-sua-tv-e-internet)
+- [Plano Mensal, Trimestral, Semestral ou Anual no MetaPlayer: qual compensa mais?](https://metaplayer.website/blog/comparativo-planos-metaplayer-mensal-a-anual)
+
+## Contexto Completo
+- [Versão estendida](https://metaplayer.website/llms-full.txt)
