@@ -16,7 +16,7 @@ export function SiteFooter() {
               height={36}
               loading="lazy"
               decoding="async"
-              className="size-9 rounded-lg border border-[#DCE6EA] object-cover"
+              className="size-9 rounded-lg border border-[#DCE6EA] object-cover transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span>MetaPlayer</span>
             <span className="rounded-md bg-primary/10 px-2 py-0.5 text-xs font-semibold text-primary">

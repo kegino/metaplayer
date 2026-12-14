@@ -31,7 +31,7 @@ export function SiteHeader() {
             alt="MetaPlayer"
             width={36}
             height={36}
-            className="size-9 rounded-lg object-cover border border-[#DCE6EA]"
+            className="size-9 rounded-lg object-cover border border-[#DCE6EA] transition-transform duration-200 hover:scale-105 drop-shadow-sm"
           />
           <span className="tracking-tight">MetaPlayer</span>
           <span className="hidden xl:inline-flex items-center rounded-md bg-primary/10 px-2 py-0.5 text-[11px] font-semibold text-primary border border-primary/20">
